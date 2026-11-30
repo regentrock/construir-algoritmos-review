@@ -1,19 +1,10 @@
-# 📚 Revisão de Algoritmos e Estruturas de Dados em Python
+# Revisão de Algoritmos e Estruturas de Dados em Python
 
 Repositório dedicado à prática e consolidação de lógica de programação, manipulação de listas, busca binária, matrizes e recursividade para a prova de algoritmos.
 
 ---
 
-## 📋 Checklist de Progresso
-
-- [x] **Desafio A:** Listas e Busca Dupla (`encontrar_duplicado`)
-- [ ] **Desafio B:** Busca Binária Adaptada (`contar_menores`)
-- [ ] **Desafio C:** Matrizes 2D (`somar_diagonal_principal`)
-- [ ] **Desafio D:** Recursividade (`soma_digitos`)
-
----
-
-## 🧩 Enunciados dos Desafios
+## Enunciados dos Desafios
 
 ### Desafio A — Listas e Busca Dupla
 Crie uma função `encontrar_duplicado(numeros)` que receba uma lista de números inteiros e retorne o **primeiro número que aparece mais de uma vez**. Se todos os números forem únicos, retorne `-1`.
@@ -54,11 +45,3 @@ Crie uma função recursiva `soma_digitos(n)` que receba um número inteiro posi
 * **Dica matemática:** Utilize o operador de resto (`n % 10`) para isolar o último dígito e a divisão inteira (`n // 10`) para reduzir o número na chamada recursiva.
 
 ---
-
-## 🚀 Como executar os testes
-
-Certifique-se de ter o **Python 3** instalado e execute o arquivo correspondente no terminal:
-
-```bash
-python nome_do_arquivo.py
-```
